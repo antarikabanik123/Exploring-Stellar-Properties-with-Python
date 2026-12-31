@@ -232,7 +232,7 @@ Most systems have luminosities around the solar range, while a smaller number of
 
 Because luminosity spans several orders of magnitude, a logarithmic x-axis was used for visualization.
 
-![Stellar Luminosity Distribution](figures/luminosity_distribution.png)
+![Stellar Luminosity Distribution](figures/luminosity dist.png)
 
 ---
 
