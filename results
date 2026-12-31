@@ -1,0 +1,236 @@
+Data_loading
+
+ pl_name  hostname  sy_snum  sy_pnum  ...  sy_kmagerr2  sy_gaiamag  sy_gaiamagerr1  sy_gaiamagerr2
+0    11 Com b    11 Com        2        1  ...       -0.346     4.44038        0.003848       -0.003848
+1    11 UMi b    11 UMi        1        1  ...       -0.270     4.56216        0.003903       -0.003903
+2    14 And b    14 And        1        1  ...       -0.240     4.91781        0.002826       -0.002826
+3    14 Her b    14 Her        1        2  ...       -0.016     6.38300        0.000351       -0.000351
+4  16 Cyg B b  16 Cyg B        3        1  ...       -0.016     6.06428        0.000603       -0.000603
+
+[5 rows x 84 columns]
+Shape:
+(6488, 84)
+
+Columns:
+['pl_name', 'hostname', 'sy_snum', 'sy_pnum', 'discoverymethod', 'disc_year', 'disc_facility', 'pl_controv_flag', 'pl_orbper', 'pl_orbpererr1', 'pl_orbpererr2', 'pl_orbperlim', 'pl_orbsmax', 'pl_orbsmaxerr1', 'pl_orbsmaxerr2', 'pl_orbsmaxlim', 'pl_rade', 'pl_radeerr1', 'pl_radeerr2', 'pl_radelim', 'pl_radj', 'pl_radjerr1', 'pl_radjerr2', 'pl_radjlim', 'pl_bmasse', 'pl_bmasseerr1', 'pl_bmasseerr2', 'pl_bmasselim', 'pl_bmassj', 'pl_bmassjerr1', 'pl_bmassjerr2', 'pl_bmassjlim', 'pl_bmassprov', 'pl_orbeccen', 'pl_orbeccenerr1', 'pl_orbeccenerr2', 'pl_orbeccenlim', 'pl_insol', 'pl_insolerr1', 'pl_insolerr2', 'pl_insollim', 'pl_eqt', 'pl_eqterr1', 'pl_eqterr2', 'pl_eqtlim', 'ttv_flag', 'st_spectype', 'st_teff', 'st_tefferr1', 'st_tefferr2', 'st_tefflim', 'st_rad', 'st_raderr1', 'st_raderr2', 'st_radlim', 'st_mass', 'st_masserr1', 'st_masserr2', 'st_masslim', 'st_met', 'st_meterr1', 'st_meterr2', 'st_metlim', 'st_metratio', 'st_logg', 'st_loggerr1', 'st_loggerr2', 'st_logglim', 'rastr', 'ra', 'decstr', 'dec', 'sy_dist', 'sy_disterr1', 'sy_disterr2', 'sy_vmag', 'sy_vmagerr1', 'sy_vmagerr2', 'sy_kmag', 'sy_kmagerr1', 'sy_kmagerr2', 'sy_gaiamag', 'sy_gaiamagerr1', 'sy_gaiamagerr2']
+
+Information:
+<class 'pandas.DataFrame'>
+RangeIndex: 6488 entries, 0 to 6487
+Data columns (total 84 columns):
+ #   Column           Non-Null Count  Dtype  
+---  ------           --------------  -----  
+ 0   pl_name          6488 non-null   str    
+ 1   hostname         6488 non-null   str    
+ 2   sy_snum          6488 non-null   int64  
+ 3   sy_pnum          6488 non-null   int64  
+ 4   discoverymethod  6488 non-null   str    
+ 5   disc_year        6488 non-null   int64  
+ 6   disc_facility    6488 non-null   str    
+ 7   pl_controv_flag  6488 non-null   int64  
+ 8   pl_orbper        6130 non-null   float64
+ 9   pl_orbpererr1    5630 non-null   float64
+ 10  pl_orbpererr2    5630 non-null   float64
+ 11  pl_orbperlim     6130 non-null   float64
+ 12  pl_orbsmax       5982 non-null   float64
+ 13  pl_orbsmaxerr1   4047 non-null   float64
+ 14  pl_orbsmaxerr2   4047 non-null   float64
+ 15  pl_orbsmaxlim    5983 non-null   float64
+ 16  pl_rade          6438 non-null   float64
+ 17  pl_radeerr1      4496 non-null   float64
+ 18  pl_radeerr2      4496 non-null   float64
+ 19  pl_radelim       6438 non-null   float64
+ 20  pl_radj          6438 non-null   float64
+ 21  pl_radjerr1      4496 non-null   float64
+ 22  pl_radjerr2      4496 non-null   float64
+ 23  pl_radjlim       6438 non-null   float64
+ 24  pl_bmasse        6457 non-null   float64
+ 25  pl_bmasseerr1    3140 non-null   float64
+ 26  pl_bmasseerr2    3140 non-null   float64
+ 27  pl_bmasselim     6457 non-null   float64
+ 28  pl_bmassj        6457 non-null   float64
+ 29  pl_bmassjerr1    3140 non-null   float64
+ 30  pl_bmassjerr2    3140 non-null   float64
+ 31  pl_bmassjlim     6457 non-null   float64
+ 32  pl_bmassprov     6488 non-null   str    
+ 33  pl_orbeccen      5414 non-null   float64
+ 34  pl_orbeccenerr1  1967 non-null   float64
+ 35  pl_orbeccenerr2  1967 non-null   float64
+ 36  pl_orbeccenlim   5414 non-null   float64
+ 37  pl_insol         5883 non-null   float64
+ 38  pl_insolerr1     4786 non-null   float64
+ 39  pl_insolerr2     4786 non-null   float64
+ 40  pl_insollim      5883 non-null   float64
+ 41  pl_eqt           5939 non-null   float64
+ 42  pl_eqterr1       2781 non-null   float64
+ 43  pl_eqterr2       2781 non-null   float64
+ 44  pl_eqtlim        5939 non-null   float64
+ 45  ttv_flag         6488 non-null   int64  
+ 46  st_spectype      2442 non-null   str    
+ 47  st_teff          6177 non-null   float64
+ 48  st_tefferr1      5870 non-null   float64
+ 49  st_tefferr2      5870 non-null   float64
+ 50  st_tefflim       6177 non-null   float64
+ 51  st_rad           6152 non-null   float64
+ 52  st_raderr1       5875 non-null   float64
+ 53  st_raderr2       5874 non-null   float64
+ 54  st_radlim        6152 non-null   float64
+ 55  st_mass          6476 non-null   float64
+ 56  st_masserr1      6198 non-null   float64
+ 57  st_masserr2      6197 non-null   float64
+ 58  st_masslim       6476 non-null   float64
+ 59  st_met           5780 non-null   float64
+ 60  st_meterr1       5496 non-null   float64
+ 61  st_meterr2       5496 non-null   float64
+ 62  st_metlim        5780 non-null   float64
+ 63  st_metratio      5763 non-null   str    
+ 64  st_logg          6144 non-null   float64
+ 65  st_loggerr1      5855 non-null   float64
+ 66  st_loggerr2      5855 non-null   float64
+ 67  st_logglim       6144 non-null   float64
+ 68  rastr            6488 non-null   str    
+ 69  ra               6488 non-null   float64
+ 70  decstr           6488 non-null   str    
+ 71  dec              6488 non-null   float64
+ 72  sy_dist          6460 non-null   float64
+ 73  sy_disterr1      6350 non-null   float64
+ 74  sy_disterr2      6350 non-null   float64
+ 75  sy_vmag          6171 non-null   float64
+ 76  sy_vmagerr1      6163 non-null   float64
+ 77  sy_vmagerr2      6158 non-null   float64
+ 78  sy_kmag          6185 non-null   float64
+ 79  sy_kmagerr1      6148 non-null   float64
+ 80  sy_kmagerr2      6137 non-null   float64
+ 81  sy_gaiamag       6126 non-null   float64
+ 82  sy_gaiamagerr1   6126 non-null   float64
+ 83  sy_gaiamagerr2   6126 non-null   float64
+dtypes: float64(70), int64(5), str(9)
+memory usage: 4.2 MB
+None
+Number of rows: 6488
+
+Missing values:
+st_teff    311
+st_rad     336
+st_mass     12
+st_met     708
+st_logg    344
+sy_dist     28
+dtype: int64
+
+
+
+
+Luminosity Calculation
+
+Original rows: 6488
+Rows with temperature and radius: 6149
+   st_teff  st_rad
+0   4874.0   13.76
+1   4213.0   29.79
+2   4888.0   11.55
+3   5338.0    0.93
+4   5750.0    1.13
+
+   st_teff  st_rad  luminosity
+0   4874.0   13.76   96.266166
+1   4213.0   29.79  251.884564
+2   4888.0   11.55   68.609376
+3   5338.0    0.93    0.632667
+4   5750.0    1.13    1.257543
+
+count    6.149000e+03
+mean     6.731674e+00
+std      9.689951e+01
+min      8.155468e-07
+25%      3.452819e-01
+50%      8.344083e-01
+75%      1.815157e+00
+max      6.264836e+03
+Name: luminosity, dtype: float64
+
+
+Mass_luminosity_Relation
+
+Stars with mass and luminosity: 6141
+count    6134.000000
+mean        4.384377
+std         0.435620
+min         0.541000
+25%         4.290000
+50%         4.453000
+75%         4.580000
+max         8.070000
+Name: st_logg, dtype: float64
+Mass-Luminosity correlation: 0.4339147752694744
+Main-sequence-like stars: 5584
+Main-sequence mass-luminosity correlation: 0.6570086892643406
+Mass-luminosity exponent: 3.8798380465640165
+Intercept: -0.01658800199831114
+Mass-Luminosity correlation: 0.4339147752694744
+
+
+Metallicity Analysis
+
+count    5773.000000
+mean        0.017248
+std         0.188214
+min        -1.000000
+25%        -0.080000
+50%         0.020000
+75%         0.130000
+max         0.790000
+Name: st_met, dtype: float64
+
+
+Stars with mass and metallicity: 5770
+Mass-Metallicity correlation: 0.17464348402712201
+Systems with metallicity and planet count: 5773
+
+
+count    5773.000000
+mean        1.811883
+std         1.172250
+min         1.000000
+25%         1.000000
+50%         1.000000
+75%         2.000000
+max         8.000000
+Name: sy_pnum, dtype: float64
+
+
+sy_pnum
+1    3194
+2    1373
+3     657
+4     320
+5     135
+6      72
+7      14
+8       8
+
+
+Name: count, dtype: int64
+         count      mean  median
+sy_pnum                         
+1         3194  0.021597   0.020
+2         1373  0.029032   0.030
+3          657 -0.007806   0.000
+4          320 -0.008139   0.020
+5          135 -0.030705  -0.010
+6           72  0.004833   0.060
+7           14  0.185286   0.106
+8            8 -0.042000  -0.120
+
+Distance Analysis
+
+count    6131.000000
+mean      471.858352
+std       467.244370
+min         1.301190
+25%        91.306000
+50%       324.413000
+75%       746.927000
+max      4330.000000
+Name: sy_dist, dtype: float64
+Systems with distance and apparent magnitude: 6119
